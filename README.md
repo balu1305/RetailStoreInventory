@@ -259,30 +259,4 @@ predictions = model.predict(new_data)
 3. **Customer Segmentation**: Develop personalized inventory strategies
 4. **Sustainability**: Optimize inventory to reduce waste and improve margins
 
-## 📞 Contact & Support
 
-For questions, suggestions, or collaboration opportunities:
-
-- **Project Maintainer**: T Vijaya Balaji
-- **Email**: [your-email@domain.com]
-- **LinkedIn**: [Your LinkedIn Profile]
-- **GitHub**: [Your GitHub Profile]
-
-## 📄 License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
-## 🙏 Acknowledgments
-
-- Dataset provided by retail industry partners
-- Built using open-source libraries and tools
-- Inspired by modern retail analytics best practices
-- Special thanks to the data science community for methodological guidance
-
----
-
-_This project demonstrates the power of combining traditional business intelligence with modern machine learning techniques to solve real-world retail challenges._
-
-**Last Updated**: September 2025
-**Version**: 1.0.0
-**Status**: Production Ready 🚀
